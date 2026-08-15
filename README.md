@@ -1,2 +1,2 @@
-# CPQ-DevKit
+# CPQ DevKit™
 CPQ DevKit™ enhancement requests
